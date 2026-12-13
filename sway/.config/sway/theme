@@ -28,7 +28,7 @@ set $crust     #11111b
 
 # Window colors
 # target                 title     bg       text   indicator  border
-client.focused           $pink     $mauve   $text  $rosewater $pink
+client.focused           $pink     $mauve   $crust  $rosewater $pink
 client.focused_inactive  $overlay0 $base    $text  $rosewater $overlay0
 client.unfocused         $overlay0 $base    $text  $rosewater $overlay0
 client.urgent            $peach    $base    $text  $overlay0  $peach
