@@ -86,13 +86,13 @@ button:hover {
 }
 
 #clock {
-    color: @maroon;
-    border-bottom: 2px solid @maroon;
+    color: @mauve;
+    border-bottom: 2px solid @mauve;
 }
 
 #clock.date {
-    color: @lavendar;
-    border-bottom: 2px solid @lavendar;
+    color: @mauve;
+    border-bottom: 2px solid @mauve;
 }
 
 #pulseaudio {
