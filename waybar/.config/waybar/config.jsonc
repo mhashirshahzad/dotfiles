@@ -1,7 +1,7 @@
 {
   "position": "top",
-  "modules-left": ["niri/workspaces"],
-  "modules-center": ["niri/window"],
+  "modules-left": ["sway/workspaces"],
+  "modules-center": ["sway/window"],
   "modules-right": ["tray","network","memory", "cpu", "pulseaudio", "battery", "clock"],
   "clock": {
     "format": "<span foreground='#f5c2e7'>   </span>{:%a %d | %I:%M %p}",
