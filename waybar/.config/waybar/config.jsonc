@@ -4,17 +4,17 @@
   "modules-center": ["sway/window"],
   "modules-right": ["tray","network","memory", "cpu", "pulseaudio", "battery", "clock"],
   "clock": {
-    "format": "<span foreground='#f5c2e7'>   </span>{:%a %d | %I:%M %p}",
+    "format": "<span foreground='#f5c2e7'>  </span>{:%a %d | %I:%M %p}",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
   },
   "tray": {
     "spacing": 10,
   },
   "cpu": {
-    "format": "Cpu   {usage}%"
+    "format": "Cpu {usage}%"
   },
   "memory": {
-    "format": "Ram   {percentage}%"
+    "format": "Ram {percentage}%"
   },
   "battery": {
     "states": {
@@ -39,7 +39,7 @@
     "tooltip-format-wifi": "Signal Strenght: {signalStrength}%"
   },
   "pulseaudio": {
-      "format": "Vol   {volume}%",
+      "format": "Vol {volume}%",
       "format-muted": "",
       "format-icons": {
           "default": ["", "", " "]
