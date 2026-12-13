@@ -12,7 +12,7 @@ exec_always --no-startup-id dunst
 font pango:JetBrainsMono Nerd Font 14
 
 # wallpaper
-exec_always --no-startup-id feh --bg-fill ~/.config/backgrounds/wallpaper-catppuccin.png
+# exec_always --no-startup-id feh --bg-fill ~/.config/backgrounds/wallpaper.jpg
 
 # removes the title bar but keeps the border
 default_border pixel 2
