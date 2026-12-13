@@ -1,0 +1,35 @@
+# Background — pure black
+color=000000
+
+# Inside / ring
+inside-color=000000
+inside-ver-color=000000
+inside-wrong-color=000000
+inside-clear-color=000000
+
+ring-color=313244
+ring-ver-color=89b4fa
+ring-wrong-color=f38ba8
+ring-clear-color=a6e3a1
+
+# Text & highlights
+key-hl-color=a6e3a1
+bs-hl-color=f38ba8
+separator-color=00000000
+line-color=00000000
+
+text-color=cdd6f4
+text-ver-color=cdd6f4
+text-wrong-color=f38ba8
+text-clear-color=cdd6f4
+
+# Layout / behavior
+indicator-idle-visible
+indicator-radius=120
+indicator-thickness=8
+font=JetBrainsMono Nerd Font
+font-size=24
+show-failed-attempts
+clock
+timestr=%H:%M
+datestr=%A, %d %B
