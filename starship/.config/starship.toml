@@ -2,6 +2,7 @@
 
 format = """
 $username\
+$hostname\
 $directory\
 
 $git_branch\
@@ -58,12 +59,19 @@ crust = "#11111b"
 show_always = true
 style_user = "fg:pink"
 style_root = "fg:red"
-format = '[@$user ]($style)'
+format = '[@$user]($style)'
+
+
+[hostname]
+ssh_only = true
+ssh_symbol=''
+style = "fg:pink"
+format = '[in $hostname]($style)'
 
 
 [directory]
 style = "fg:peach"
-format = "[$path ]($style)"
+format = "[ $path ]($style)"
 truncation_length = 0
 
 [directory.substitutions]
