@@ -1,6 +1,10 @@
 # DOTFILES
 These are mostly taken from others and edited to match my preferences.
 
+## Includes a tui to manage dotfiles
+```
+./dotui
+```
 
 ### Sudo 
 1. To get sudo feedback, do
