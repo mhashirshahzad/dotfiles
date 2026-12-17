@@ -66,7 +66,7 @@ format = '[@$user]($style)'
 ssh_only = true
 ssh_symbol=''
 style = "fg:pink"
-format = '[in $hostname]($style)'
+format = '[ ssh in $hostname]($style)'
 
 
 [directory]
