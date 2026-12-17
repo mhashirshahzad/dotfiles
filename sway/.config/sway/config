@@ -5,6 +5,8 @@ include ~/.config/sway/theme
 
 # Font
 font pango:JetBrainsMono Nerd Font 14
+exec systemctl --user import-environment WAYLAND_DISPLAY DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP
 
 # Autostart
 exec_always --no-startup-id mako
