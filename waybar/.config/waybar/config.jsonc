@@ -4,7 +4,14 @@
   "modules-center": ["sway/window"],
   "modules-right": ["tray","network","memory", "cpu", "pulseaudio", "battery", "clock"],
   "clock": {
-    "format": "<span foreground='#cba6f7'>  </span>{:%a %d | %I:%M %p}",
+    "format": "<span foreground='#cba6f7'>  </span>{:%I:%M %p}",
+    "tooltip": true,
+    "calendar": {
+        "mode": "month",
+        "format": {
+            "today": "<span foreground='#cba6f7'><b><u>{}</u></b></span>"
+        }
+    },
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
   },
   "tray": {
@@ -36,7 +43,8 @@
     "format-ethernet": "<span size='13000' foreground='#f5e0dc'> </span> Eth",
     "format-linked": "{ifname} (No IP) ",
     "format-disconnected": "<span size='13000' foreground='#f5e0dc'>  </span>Dsc",
-    "tooltip-format-wifi": "Signal Strenght: {signalStrength}%"
+    "tooltip-format-wifi": "Signal Strenght: {signalStrength}%",
+    "on-click": "nm-connection-editor"
   },
   "pulseaudio": {
       "format": "Vol {volume}%",

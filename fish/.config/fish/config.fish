@@ -36,6 +36,3 @@ set -g fish_key_bindings fish_vi_key_bindings
 bind -M insert \e\x7f backward-kill-word
 # Alt+Backspace: delete the previous word in normal mode
 bind -M default \e\x7f backward-kill-word
-
-# Added by Antigravity CLI installer
-set -gx PATH ~/.local/bin $PATH
