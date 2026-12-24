@@ -12,11 +12,13 @@ exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY SWAYSO
 exec_always --no-startup-id mako
 # exec_always --no-startup-id swaybg -i ~/.config/backgrounds/wallpaper-catppuccin.png -m fill
 exec_always --no-startup-id waybar
+
 exec_always --no-startup-id swayidle -w \
     timeout 300 'swaylock -f' \
-    timeout 600 'swaymsg "output * dpms off"' \
-    resume 'swaymsg "output * dpms on"' \
+    timeout 600 'swaymsg "output * power off"' \
+        resume 'swaymsg "output * power on"' \
     before-sleep 'swaylock -f'
+
 exec --no-startup-id dex --autostart --environment sway
 
 # Borders
