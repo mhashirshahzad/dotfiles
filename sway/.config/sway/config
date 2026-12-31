@@ -149,3 +149,8 @@ mode "resize" {
 bindsym $mod+r mode "resize"
 
 seat seat0 xcursor_theme Bibata-Modern-Classic 24
+
+# so that wofi can see flatpak
+set $flatpak_dirs /var/lib/flatpak/exports/share:/home/bongo/.local/share/flatpak/exports/share
+
+exec_always dbus-update-activation-environment --systemd XDG_DATA_DIRS
